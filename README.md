@@ -1,4 +1,4 @@
-# Nassim Boughedaoui
+# LANCKMANN
 
 Je travaille sur les plateformes : pipelines de livraison, déploiement sur Linux, observabilité et orchestration d'agents IA pour les opérations TI.
 
